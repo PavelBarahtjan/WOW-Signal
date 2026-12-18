@@ -1,0 +1,5 @@
+target_km_s	half_range	best_km_s	beam	width	peak	as_high	controls
+-74.3	2	-75.02	pos_p08	4.1	2.2948661261	48	98
+-74.3	6	-76.67	neg_m08	1.2	2.7226583257	15	32
+81.9	2	79.97	neg_p00	1.2	2.1377915564	62	98
+81.9	6	84.91	pos_m08	2.1	3.5719100739	1	34
