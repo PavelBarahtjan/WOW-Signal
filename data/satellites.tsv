@@ -1,0 +1,637 @@
+selection	num	name	type	free_phase	nasa	file_status	records	within30	within7	within1	computed
+orbit	00432	Explorer 14	P	1	0	present	3	0	0	0	0
+orbit	00532	Delta 16 Stage 3	R3	1	0	present	1536	16	5	1	16
+orbit	00625	Delta 20 Stage 3	R3	1	0	present	5065	5	1	1	5
+orbit	00748	Elektron-2	P	1	0	present	2632	7	2	0	7
+orbit	00751	Vostok 8K72 No. 18 Stage 3	R3	1	0	present	2991	3	1	0	3
+orbit	00830	Elektron-4	P	1	0	present	1337	5	2	0	5
+orbit	00832	Vostok 8K72 No. 19 Stage 3	R3	1	0	present	1516	6	2	0	6
+orbit	00869	Kosmos-41	P	1	0	present	6483	9	5	1	9
+orbit	00898	Blok-L No. R103-36	R4	1	0	present	3748	6	1	1	6
+orbit	00963	Explorer 26	P	1	0	present	6018	8	1	0	8
+orbit	01324	Molniya-1	P	1	0	present	601	12	4	1	12
+orbit	01863	Transtage 8	R3	1	0	present	6169	6	1	0	0
+orbit	01967	Blok-L No. U103-35	R4	1	0	present	516	5	1	0	5
+orbit	02195	OGO 3	P	1	0	present	38	0	0	0	0
+orbit	02428	Agena D 1803	R2	1	0	present	1596	33	7	1	33
+orbit	02643	Delta 44 Stage 3	R3	1	0	present	3234	1	0	0	0
+orbit	02765	Vela IV-A	P   D      D	1	0	present	1641	0	0	0	0
+orbit	02767	ERS 18	P	1	0	present	10	0	0	0	0
+orbit	02768	ERS 20	P	1	0	present	9	0	0	0	0
+orbit	02769	ERS 27	P	1	0	present	19	0	0	0	0
+orbit	02770	Transtage 10	R3	1	0	present	164	0	0	0	0
+orbit	02805	Kosmos-159	P	1	0	present	805	6	2	0	6
+orbit	02924	Blok-L No. Ya716-56	R4	1	0	present	734	5	1	0	5
+orbit	02971	Unk US GTO object?	R3	1	0	present	532	0	0	0	0
+orbit	02978	Agena B 6502	R2	1	0	missing	0	0	0	0	0
+orbit	03950	ERS 29	P	1	0	present	18	0	0	0	0
+orbit	03951	ERS 26	P	1	0	present	30	0	0	0	0
+orbit	03952	OV5-9	P	1	0	present	6	0	0	0	0
+orbit	03956	Transtage 15	R3	1	0	present	104	0	0	0	0
+orbit	04251	Delta 74 Stage 3	R3	1	0	present	668	0	0	0	0
+orbit	04298	Delta 75 Stage 3	R3	1	0	present	4279	1	1	1	1
+orbit	04354	Delta 77 Stage 3	R3	1	0	present	4514	9	4	1	9
+orbit	04377	Delta 78 Stage 3	R3	1	0	present	609	0	0	0	0
+orbit	04476	LES 4?	C  X	1	0	present	20	0	0	0	0
+orbit	04486	Delta 79 Stage 3	R3	1	0	present	768	0	0	0	0
+orbit	04511	Agena D 1551?	R2------c	1	0	present	21	0	0	0	0
+orbit	04760	Kosmos-379	PP H	1	0	present	3133	6	2	0	6
+orbit	04882	Centaur AC-25	R2	1	0	present	5346	6	2	0	6
+orbit	04903	Delta 82 Stage 3	R3	1	0	present	680	0	0	0	0
+orbit	05053	OPS 4788	P       C	1	0	present	4	0	0	0	0
+orbit	05054	Agena D	R3	1	0	present	619	0	0	0	0
+orbit	05309	deb Transtage 8	D  P	1	0	present	45	0	0	0	0
+orbit	05407	Kosmos-434	PP-H	1	0	present	2570	28	5	0	28
+orbit	05457	deb Transtage 8	D  P	1	0	present	33	0	0	0	0
+orbit	05515	deb Transtage 8	D  P	1	0	present	12	0	0	0	0
+orbit	05632	deb Transtage 8	D  P	1	0	present	69	0	0	0	0
+orbit	05713	Blok-L	R4	1	0	present	334	13	5	0	13
+orbit	05816	Centaur AC-28	R2	1	0	present	5203	5	1	0	5
+orbit	05975	Star 37D yo weight?	C  Y	1	0	present	4323	5	1	0	5
+orbit	05977	Delta 66 Stage 3	R3	1	0	present	3748	1	1	0	1
+orbit	05978	Delta 63 Stage 3	R3	1	0	present	818	0	0	0	0
+orbit	05986	deb Transtage 8	D  P	1	0	present	87	0	0	0	0
+orbit	05987	Unknown US GTO debris	D  P    ?	1	0	present	2296	2	0	0	2
+orbit	05988	Unknown US GTO debris	D  P    ?	1	0	present	374	7	1	1	7
+orbit	05990	Unknown US GTO debris	D  P    ?	1	0	present	678	0	0	0	0
+orbit	05991	deb Transtage 8	D  P	1	0	present	38	0	0	0	0
+orbit	05992	deb Transtage 8	D  P	1	0	present	20	0	0	0	0
+orbit	05998	deb Transtage 8	D  P	1	0	present	87	0	0	0	0
+orbit	06058	Centaur AC-29	R2	1	0	present	4956	6	1	1	6
+orbit	06192	Kosmos-520	P	1	0	present	4238	5	1	0	5
+orbit	06208	Molniya-2	P	1	0	present	423	11	2	0	11
+orbit	06231	Molniya-1	P	1	0	present	409	14	4	1	14
+orbit	06302	Blok-L	R4	1	0	present	3372	6	1	0	6
+orbit	06303	Blok-L	R4	1	0	present	72	9	2	1	9
+orbit	06356	Molniya-1	P	1	0	present	290	3	2	1	3
+orbit	06368	Blok-L	R4	1	0	present	179	4	0	0	4
+orbit	06418	Molniya-2	P	1	0	present	326	18	4	0	18
+orbit	06439	Blok-L	R4	1	0	present	175	6	2	0	6
+orbit	06722	Molniya-2	P	1	0	present	203	6	1	0	6
+orbit	06741	Blok-L	R4	1	0	present	170	5	1	1	5
+orbit	06779	Centaur AC-26	R2	1	0	present	4609	5	1	1	5
+orbit	06791	OPS 7724	P	1	0	present	727	0	0	0	0
+orbit	06792	Agena D	R3	1	0	present	60	0	0	0	0
+orbit	06797	Centaur D-1A AC-31	R2	1	0	present	5016	5	1	1	5
+orbit	06805	Molniya-1	P	1	0	present	277	6	2	0	6
+orbit	06815	Blok-L	R4	1	0	present	187	6	2	0	6
+orbit	06877	Molniya-2	P	1	0	present	823	5	1	0	5
+orbit	06898	Blok-L	R4	1	0	present	682	4	1	1	4
+orbit	06916	Kosmos-606	P	1	0	present	4529	5	1	1	5
+orbit	06932	Molniya-1	P	1	0	present	264	7	1	0	7
+orbit	06939	Blok-L	R4	1	0	present	3669	4	1	0	4
+orbit	06940	Blok-L	R4	1	0	present	204	5	1	1	5
+orbit	06958	Molniya-1	P	1	0	present	1612	9	3	0	9
+orbit	07000	Molniya-2	P	1	0	present	1311	6	2	0	6
+orbit	07178	Blok-L	R4	1	0	present	1305	4	1	0	4
+orbit	07260	Molniya-1	P	1	0	present	1184	5	1	1	5
+orbit	07264	Blok-L	R4	1	0	present	789	5	1	0	5
+orbit	07276	Molniya-2	P	1	0	present	4804	6	2	0	6
+orbit	07352	Kosmos-665	P	1	0	present	1624	7	2	0	7
+orbit	07354	Blok-L	R4	1	0	present	1245	4	1	0	4
+orbit	07372	Blok-L	R4	1	0	present	916	4	1	0	4
+orbit	07373	Blok-L	R4	1	0	present	3941	6	1	0	6
+orbit	07376	Molniya-2	P	1	0	present	5357	6	1	0	6
+orbit	07382	Blok-L	R4	1	0	present	4388	5	1	0	5
+orbit	07399	DM-2L SOZ-1	C  M	1	0	present	133	9	2	0	9
+orbit	07468	Delta 103 Stage 3	R3	1	0	present	136	0	0	0	0
+orbit	07480	Molniya-1	P	1	0	present	1203	6	1	0	6
+orbit	07485	Blok-L	R4	1	0	present	867	5	1	0	5
+orbit	07540	Molniya-3	P	1	0	present	1311	5	1	0	5
+orbit	07545	Centaur D-1A AC-32	R2	1	0	present	4540	6	2	0	6
+orbit	07546	Blok-L	R4	1	0	present	795	3	1	1	3
+orbit	07583	Molniya-2	P	1	0	present	1415	4	1	0	4
+orbit	07586	Blok-L	R4	1	0	present	1196	5	1	0	5
+orbit	07625	Kosmos-706	P	1	0	present	3167	7	2	0	7
+orbit	07629	Blok-L	R4	1	0	present	2831	7	1	0	7
+orbit	07641	Molniya-2	P	1	0	present	1118	2	0	0	2
+orbit	07653	Blok-L	R4	1	0	present	870	5	1	0	5
+orbit	07687	OPS 2439	P       C	1	0	present	12	0	0	0	0
+orbit	07688	Agena D	R3	1	0	present	309	0	0	0	0
+orbit	07738	Molniya-3	P	1	0	present	1604	5	2	0	5
+orbit	07741	Blok-L	R4	1	0	present	1875	6	1	0	6
+orbit	07780	Molniya-1	P	1	0	present	5656	6	1	0	6
+orbit	07794	Delta 110 Stage 3	R3	1	0	present	6118	0	0	0	0
+orbit	07800	Blok-L	R4	1	0	present	3539	5	1	0	5
+orbit	07902	Centaur D-1A AC-35	R2	1	0	present	4253	5	2	0	5
+orbit	07903	Molniya-1	P	1	0	present	1253	5	1	0	5
+orbit	07910	SRET 2	P	1	0	present	6	0	0	0	0
+orbit	08015	Molniya-2	P	1	0	present	4760	5	1	1	5
+orbit	08018	Blok-L	R4	1	0	present	3690	5	2	0	5
+orbit	08166	deb Delta 104	D  P	1	0	present	2342	3	1	0	3
+orbit	08187	Molniya-1	P	1	0	present	1110	4	1	0	4
+orbit	08195	Molniya-2	P	1	0	present	5649	5	1	0	5
+orbit	08274	Blok-L	R4	1	0	present	844	5	1	0	5
+orbit	08312	Delta 92 Stage 3	R3	1	0	missing	0	0	0	0	0
+orbit	08331	Centaur D-1AR AC-36	R2	1	0	present	4588	4	1	0	4
+orbit	08368	Delta 116 Stage 3	R3	1	0	present	7066	7	1	0	7
+orbit	08414	DM-4L SOZ-1	C  M	1	0	present	93	6	2	0	6
+orbit	08415	DM-4L SOZ-2	C  M	1	0	present	117	5	1	0	5
+orbit	08418	Blok-L	R4	1	0	present	3751	5	1	1	5
+orbit	08425	Molniya-3	P	1	0	present	5461	6	1	0	6
+orbit	08462	Blok-L	R4	1	0	present	3562	5	1	0	5
+orbit	08479	Delta 118 Stage 3	R3	1	0	present	2559	10	4	1	10
+orbit	08492	Molniya-2	P	1	0	present	1784	5	2	0	5
+orbit	08521	Molniya-3	P	1	0	present	1138	5	2	0	5
+orbit	08529	Blok-L	R4	1	0	present	628	4	1	1	4
+orbit	08546	DM-3L SOZ-1	C  M	1	0	present	5066	2	0	0	2
+orbit	08547	DM-3L SOZ-2	C  M	1	0	present	4800	7	3	1	7
+orbit	08548	Blok-L	R4	1	0	present	1490	5	1	0	5
+orbit	08559	Delta 108 Stage 3	R3	1	0	present	345	0	0	0	0
+orbit	08600	Blok-L	R4	1	0	present	841	6	1	1	6
+orbit	08601	Molniya-1	P	1	0	present	3972	4	1	0	4
+orbit	08621	Centaur D-1AR AC-37	R2	1	0	present	4399	6	1	0	6
+orbit	08701	Blok-L	R4	1	0	present	3568	6	1	0	6
+orbit	08702	Delta 120 Stage 3	R3	1	0	present	8315	0	0	0	0
+orbit	08741	Molniya-1	P	1	0	present	1706	9	5	1	9
+orbit	08746	LES 8	P   G	0	1	present	3184	4	1	0	4
+orbit	08747	LES 9	P   G	0	1	present	3662	2	1	0	2
+orbit	08762	Molniya-1	P	1	0	present	1227	5	1	1	5
+orbit	08792	Blok-L	R4	1	0	present	481	5	2	1	5
+orbit	08793	Delta 121 Stage 3	R3	1	0	present	45	0	0	0	0
+orbit	08810	Delta 122 Stage 3	R3	1	0	present	39	0	0	0	0
+orbit	08833	Molniya-3	P	1	0	present	1423	6	2	0	6
+orbit	08840	Centaur D-1AR AC-38	R2	1	0	present	4466	5	2	0	5
+orbit	08844	Blok-L	R4	1	0	present	1416	5	1	1	5
+orbit	08871	OPS 7837	P       C	1	0	present	2	0	0	0	0
+orbit	08872	Agena D	R3      C	1	0	missing	0	0	0	0	0
+orbit	08910	Delta 124 Stage 3	R3	1	0	present	3669	4	1	0	4
+orbit	09017	Delta 125 Stage 3	R3	1	0	present	6532	5	1	0	5
+orbit	09049	Molniya-1	P	1	0	present	1343	4	1	0	4
+orbit	09269	Blok-L	R4	1	0	present	1265	6	2	0	6
+orbit	09270	OPS 7940	P	1	0	present	695	0	0	0	0
+orbit	09271	Agena D	R3	1	0	present	124	0	0	0	0
+orbit	09329	Centaur AC-40	R2	1	0	present	4389	4	1	1	4
+orbit	09411	Blok-L	R4	1	0	present	1408	5	1	1	5
+orbit	09495	Kosmos-862	P	1	0	present	3855	4	1	0	4
+orbit	09506	Blok-L	R4	1	0	present	1981	7	1	1	7
+orbit	09574	Molniya-2	P	1	0	present	1822	5	2	0	5
+orbit	09579	Blok-L	R4	1	0	present	1342	5	1	1	5
+orbit	09635	Molniya-3	P	1	0	present	1614	5	2	0	5
+orbit	09647	Blok-L	R4	1	0	present	922	5	1	1	5
+orbit	09787	Delta 128 Stage 3	R3	1	0	present	333	0	0	0	0
+orbit	09829	Molniya-2	P	1	0	present	5036	5	2	0	5
+orbit	09850	Blok-L	R4	1	0	present	3636	5	2	0	5
+orbit	09859	N-I-3F Stage 3	R3	1	0	present	2556	10	2	0	10
+orbit	09864	Delta 129 Stage 3	R3	1	0	present	756	0	0	0	0
+orbit	09880	Molniya-1	P	1	0	present	5832	5	2	0	5
+orbit	09888	deb Kosmos-862	D  Z	1	0	present	28	2	1	0	2
+orbit	09889	Kosmos-862 baffle?	D  Z	1	0	present	1004	6	2	1	6
+orbit	09890	deb Kosmos-862	D  Z	1	0	present	7	1	0	0	1
+orbit	09891	deb Kosmos-862	D  Z	1	0	present	128	1	0	0	1
+orbit	09892	Kosmos-862 large deb	D  Z	1	0	present	2104	11	5	1	11
+orbit	09893	deb Kosmos-862	D  Z	1	0	present	2	0	0	0	0
+orbit	09894	deb Kosmos-862	D  Z	1	0	present	8	0	0	0	0
+orbit	09895	deb Kosmos-862	D  Z	1	0	present	25	0	0	0	0
+orbit	09896	deb Kosmos-862	D  Z	1	0	present	699	4	4	2	4
+orbit	09902	deb Kosmos-862	D  Z	1	0	present	7	0	0	0	0
+orbit	09911	Kosmos-903	P	1	0	present	4748	8	2	1	8
+orbit	09921	Blok-L	R4	1	0	present	3532	6	1	1	6
+orbit	09927	Blok-L	R4	1	0	present	3493	5	1	0	5
+orbit	09931	Geos 1	P	1	1	present	3111	1	0	0	1
+orbit	09941	Molniya-3	P	1	0	present	5187	5	1	0	5
+orbit	09980	Blok-L	R4	1	0	present	1038	0	0	0	0
+orbit	10017	Agena D 2807	R2      C	1	0	missing	0	0	0	0	0
+orbit	10025	Centaur AC-39	R2	1	0	present	4238	5	1	0	5
+orbit	10059	Kosmos-917	P	1	0	present	3035	10	2	0	10
+orbit	10089	Blok-L	R4	1	0	present	3222	4	0	0	4
+orbit	10091	NTS 2	P	0	1	present	2418	5	0	0	5
+orbit	10092	Molniya-1	P	1	1	present	2936	6	1	0	6
+orbit	10150	Kosmos-931	P	1	0	present	4115	11	2	1	11
+orbit	10155	Blok-L	R4	1	0	present	3620	5	1	0	5
+orbit	10156	Delta 132 Stage 3	R3	1	0	present	838	3	1	0	3
+orbit	10167	Blok-L	R4	1	0	present	2573	6	2	0	6
+orbit	10276	DM-7L SOZ-1	C  M	1	0	present	22	6	1	0	6
+orbit	10277	DM-7L SOZ-2	C  M	1	0	present	5	4	1	0	4
+orbit	10409	Delta 131 Stage 3	R3	1	0	present	6	0	0	0	0
+orbit	10960	SVS Stage 2	C  M	1	0	present	5143	2	0	0	2
+orbit	11984	Delta 47 Stage 3	R3	1	0	present	1028	0	0	0	0
+orbit	13091	deb Kosmos-41	C  X	1	0	present	1951	1	0	0	1
+orbit	13906	deb Transtage 8	D  P	1	0	present	2300	1	1	0	1
+orbit	13912	OV2-3	P	1	0	present	4218	0	0	0	0
+orbit	13939	Delta 94 Stage 3	R3	1	0	present	1105	0	0	0	0
+orbit	13957	deb Transtage 8	D  P	1	0	present	2458	0	0	0	0
+orbit	13958	deb Transtage 8	D  P	1	0	present	20	0	0	0	0
+orbit	14756	deb Transtage 8	D  P	1	0	present	1434	0	0	0	0
+orbit	18589	deb Elektron 2?	D  O	1	0	present	3836	0	0	0	0
+orbit	19518	deb Transtage 8	D  P	1	0	present	531	0	0	0	0
+orbit	19592	deb Transtage 8	D  P	1	0	present	1090	0	0	0	0
+orbit	19595	deb Transtage 8	D  P	1	0	present	503	0	0	0	0
+orbit	20672	deb Transtage 8	D  P	1	0	present	317	0	0	0	0
+orbit	20760	deb Transtage 8	D  P	1	0	present	921	0	0	0	0
+orbit	21692	deb Transtage 8	D  P	1	0	present	740	0	0	0	0
+orbit	25552	deb Kosmos-41	D  P	1	0	present	182	0	0	0	0
+orbit	25553	deb Kosmos-41	D  P	1	0	present	109	0	0	0	0
+orbit	25554	deb Kosmos-41	D  P	1	0	present	87	0	0	0	0
+orbit	25555	deb Kosmos-41	D  P	1	0	present	177	0	0	0	0
+orbit	25556	deb Kosmos-41	D  P	1	0	present	160	0	0	0	0
+orbit	25557	deb Kosmos-41	D  P	1	0	present	284	0	0	0	0
+orbit	26048	deb Transtage 8	D  P	1	0	present	1066	0	0	0	0
+orbit	26050	deb Transtage 8	D  P	1	0	present	502	0	0	0	0
+orbit	26468	deb Kosmos-41	D  P	1	0	present	6	0	0	0	0
+orbit	26524	deb Transtage 8	D  P	1	0	present	321	0	0	0	0
+orbit	26525	deb Transtage 8	D  P	1	0	present	332	0	0	0	0
+orbit	26526	deb Transtage 8	D  P	1	0	present	190	0	0	0	0
+orbit	26527	deb Transtage 8	D  P	1	0	present	257	0	0	0	0
+orbit	26528	deb Transtage 8	D  P	1	0	present	362	0	0	0	0
+orbit	26529	deb Transtage 8	D  P	1	0	present	339	0	0	0	0
+orbit	26530	deb Transtage 8	D  P	1	0	present	585	0	0	0	0
+orbit	26558	Delta 13 Stage 3	R3	1	0	present	3	0	0	0	0
+orbit	26668	deb Kosmos-41	D  P	1	0	present	55	0	0	0	0
+orbit	26763	deb Transtage 8	D  P	1	0	present	240	0	0	0	0
+orbit	26764	deb Transtage 8	D  P	1	0	present	127	0	0	0	0
+orbit	26765	deb Transtage 8	D  P	1	0	present	75	0	0	0	0
+orbit	26777	deb Transtage 8	D  P	1	0	present	156	0	0	0	0
+orbit	26778	deb Transtage 8	D  P	1	0	present	389	0	0	0	0
+orbit	26779	deb Transtage 8	D  P	1	0	present	178	0	0	0	0
+orbit	26780	deb Transtage 8	D  P	1	0	present	199	0	0	0	0
+orbit	26781	deb Transtage 8	D  P	1	0	present	323	0	0	0	0
+orbit	26783	deb Transtage 8	D  P	1	0	present	146	0	0	0	0
+orbit	26961	deb Kosmos-41	D  P	1	0	present	60	0	0	0	0
+orbit	27722	deb Transtage 8	D  P	1	0	present	78	0	0	0	0
+orbit	27723	deb Transtage 8	D  P	1	0	present	99	0	0	0	0
+orbit	27790	deb Transtage?	D  P	1	0	present	55	0	0	0	0
+orbit	27791	deb Transtage 8	D  P	1	0	present	73	0	0	0	0
+orbit	27792	deb Transtage 8	D  P	1	0	present	117	0	0	0	0
+orbit	27793	deb Transtage 8	D  P	1	0	present	44	0	0	0	0
+orbit	27794	deb Transtage 8	D  P	1	0	present	7	0	0	0	0
+orbit	27860	deb Kosmos-41	D  P	1	0	present	23	0	0	0	0
+orbit	27861	deb Kosmos-41	D  P	1	0	present	54	0	0	0	0
+orbit	27862	deb Kosmos-41	D  P	1	0	present	31	0	0	0	0
+orbit	27863	deb Kosmos-41	D  P	1	0	present	95	0	0	0	0
+orbit	27864	deb Transtage 8	D  P	1	0	present	55	0	0	0	0
+orbit	27865	deb Transtage 8	D  P	1	0	present	32	0	0	0	0
+orbit	27866	deb Transtage 8	D  P	1	0	present	31	0	0	0	0
+orbit	27867	deb Transtage 8	D  P	1	0	present	83	0	0	0	0
+orbit	27878	deb Transtage 8	D  P	1	0	present	51	0	0	0	0
+orbit	27879	deb Transtage 8	D  P	1	0	present	57	0	0	0	0
+orbit	28550	deb Transtage 8	D  P	1	0	present	38	0	0	0	0
+orbit	28551	deb Transtage 8	D  P	1	0	present	37	0	0	0	0
+orbit	28552	deb Transtage 8	D  P	1	0	present	26	0	0	0	0
+orbit	28553	deb Transtage 8	D  P	1	0	present	32	0	0	0	0
+orbit	28663	deb Transtage?	D  P	1	0	present	9	0	0	0	0
+orbit	28804	deb Transtage 8	D  P	1	0	present	4	0	0	0	0
+orbit	28805	deb Transtage 8	D  P	1	0	present	11	0	0	0	0
+orbit	28806	deb Transtage 8	D  P	1	0	present	7	0	0	0	0
+orbit	28807	deb Transtage 8	D  P	1	0	present	2	0	0	0	0
+orbit	28808	deb Transtage 8	D  P	1	0	present	6	0	0	0	0
+orbit	28814	deb Transtage 8	D  P	1	0	present	28	0	0	0	0
+orbit	28815	deb Transtage 8	D  P	1	0	present	26	0	0	0	0
+orbit	28816	deb Transtage 8	D  P	1	0	present	10	0	0	0	0
+orbit	28817	deb Transtage 8	D  P	1	0	present	5	0	0	0	0
+orbit	28818	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+orbit	28819	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+orbit	28820	deb Transtage 8	D  P	1	0	present	1	0	0	0	0
+orbit	28821	deb Transtage 8	D  P	1	0	present	4	0	0	0	0
+orbit	28833	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+orbit	28834	deb Transtage 8	D  P	1	0	present	2	0	0	0	0
+orbit	28835	deb Transtage 8	D  P	1	0	present	27	0	0	0	0
+orbit	28836	deb Transtage 8	D  P	1	0	present	1	0	0	0	0
+orbit	28837	deb Transtage 8	D  P	1	0	present	27	0	0	0	0
+orbit	28838	deb Transtage 8	D  P	1	0	present	19	0	0	0	0
+orbit	28839	deb Transtage 8	D  P	1	0	present	20	0	0	0	0
+orbit	28840	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+orbit	29007	deb Kosmos-41	D  P	1	0	empty	0	0	0	0	0
+orbit	29011	deb Transtage 8	D  P	1	0	present	38	0	0	0	0
+orbit	29012	deb Transtage 8	D  P	1	0	present	2	0	0	0	0
+orbit	29013	deb Transtage 8	D  P	1	0	present	1	0	0	0	0
+orbit	34163	deb Transtage 8	D  P	1	0	present	20	0	0	0	0
+orbit	34164	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+orbit	34165	deb Transtage 8	D  P	1	0	present	11	0	0	0	0
+orbit	34166	deb Transtage 8?	D  P	1	0	present	2	0	0	0	0
+orbit	34167	deb Transtage 8	D  P	1	0	present	9	0	0	0	0
+orbit	34168	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+orbit	34169	deb Transtage 8	D  P	1	0	present	5	0	0	0	0
+orbit	34170	deb Transtage 8	D  P	1	0	present	34	0	0	0	0
+orbit	34171	deb Transtage 8	D  P	1	0	present	4	0	0	0	0
+orbit	34172	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+orbit	34173	deb Transtage 8	D  P	1	0	present	30	0	0	0	0
+orbit	35502	deb Transtage 8	D  P	1	0	present	12	0	0	0	0
+orbit	35503	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+orbit	36979	deb Transtage 8	D  P	1	0	present	1	0	0	0	0
+orbit	36980	deb Transtage 8	D  P	1	0	present	21	0	0	0	0
+orbit	36981	deb Transtage 8	D  P	1	0	present	22	0	0	0	0
+orbit	36982	deb Transtage 8	D  P	1	0	present	4	0	0	0	0
+orbit	40551	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+orbit	47713	deb Transtage 8	D  P	1	0	empty	0	0	0	0	0
+extended	00445	Explorer 15	P	0	0	present	1	0	0	0	0
+extended	00553	Syncom 1	P   G	0	0	present	2	0	0	0	0
+extended	00573	Telstar 2	P	0	0	present	6	6	1	0	6
+extended	00575	Delta 18 Stage 3	R3	0	0	present	7	7	2	0	7
+extended	00614	Hitchhiker II	P	0	0	present	9	9	2	1	9
+extended	00634	Syncom 2	P   G	0	0	present	2	0	0	0	0
+extended	00674	Vela I-A	P   D      D	0	0	present	1	0	0	0	0
+extended	00692	Vela I-B	P   D      D	0	0	present	2	0	0	0	0
+extended	00746	Elektron-1	P	0	0	present	35	35	10	2	35
+extended	00829	Elektron-3	P	0	0	present	20	20	7	1	20
+extended	00831	Elektron-3 motor?	C  M	0	0	present	46	46	12	1	46
+extended	00836	Vela II-A	P   D      D	0	0	present	2	0	0	0	0
+extended	00858	Syncom 3	P   G		0	present	2	0	0	0	0
+extended	00862	Delta 25 Stage 3	R3	0	0	present	8	8	1	0	8
+extended	01317	Early Bird	P   G  M		0	present	2	0	0	0	0
+extended	01318	Delta 30 Stage 3	R3	0	0	present	18	18	5	0	18
+extended	01360	LES 2	P	0	0	present	3	2	0	0	2
+extended	01458	Vela III-A	P   D      D	0	0	present	2	0	0	0	0
+extended	02150	OV3-1	P	0	0	present	16	16	4	1	16
+extended	02167	Scout S145C Stage 4	R4	0	0	present	26	26	7	1	26
+extended	02207	GGTS	P		0	present	2	0	0	0	0
+extended	02208	OV3-1 despin weight?	C  Y	0	0	present	17	17	4	0	0
+extended	02209	OV3-1 despin weight?	C  Y	0	0	present	6	6	1	0	6
+extended	02215	OPS 9311	P		0	present	2	0	0	0	0
+extended	02216	OPS 9312	P		0	present	2	0	0	0	0
+extended	02217	OPS 9313	P		0	present	2	0	0	0	0
+extended	02218	OPS 9314	P		0	present	2	0	0	0	0
+extended	02219	OPS 9315	P		0	present	2	0	0	0	0
+extended	02220	OPS 9316	P		0	present	2	0	0	0	0
+extended	02221	OPS 9317	P		0	present	2	0	0	0	0
+extended	02222	Transtage 11	R3		0	present	25	25	6	0	25
+extended	02362	West Ford dipoles	C  C      +	0	0	present	26	26	2	1	26
+extended	02363	West Ford dipoles	C  C      +	0	0	present	11	11	3	0	11
+extended	02367	West Ford dipoles	C  C      +	0	0	present	19	19	4	1	19
+extended	02374	West Ford dipoles	C  C      +	0	0	present	20	20	5	1	20
+extended	02379	West Ford dipoles	C  C      +	0	0	present	24	24	7	1	24
+extended	02389	OV3-3	P	0	0	present	11	11	2	1	11
+extended	02404	Scout S148C Stage 4	R4	0	0	present	15	15	4	0	15
+extended	02429	deb West Ford (1966-00B)	C  C      +	0	0	present	1	0	0	0	0
+extended	02430	deb West Ford (1966-00C)	C  C      +	0	0	present	1	0	0	0	0
+extended	02496	West Ford dipoles	C  C      +	0	0	present	19	19	8	1	19
+extended	02497	West Ford large cluster	C  C      +	0	0	present	18	18	7	1	18
+extended	02514	INTELSAT II F-1	P      F	0	0	present	2	0	0	0	0
+extended	02522	West Ford cluster	C  C      +	0	0	present	1	0	0	0	0
+extended	02529	LES 2 AKM	C  M	0	0	present	5	5	1	0	5
+extended	02608	ATS 1	P   G		0	present	2	2	1	1	2
+extended	02639	INTELSAT II F-2	P   G  M		0	present	2	0	0	0	0
+extended	02645	OPS 9321	P		0	present	2	0	0	0	0
+extended	02649	OPS 9322	P		0	present	2	0	0	0	0
+extended	02650	OPS 9323	P		0	present	2	0	0	0	0
+extended	02651	OPS 9324	P		0	present	2	0	0	0	0
+extended	02652	OPS 9325	P		0	present	2	0	0	0	0
+extended	02653	OPS 9326	P		0	present	2	1	0	0	1
+extended	02654	OPS 9327	P		0	present	2	0	0	0	0
+extended	02655	OPS 9328	P		0	present	2	0	0	0	0
+extended	02660	Transtage 13	R3		0	present	2	0	0	0	0
+extended	02717	INTELSAT II F-3	P   G  M		0	present	3	2	1	0	2
+extended	02766	Vela IV-B	P   D      D	0	0	present	1	0	0	0	0
+extended	02800	OV3-3 despin weight?	C  Y	0	0	present	2	0	0	0	0
+extended	02862	OPS 9331	P		0	present	2	0	0	0	0
+extended	02863	OPS 9332	P		0	present	2	0	0	0	0
+extended	02864	OPS 9333	P		0	present	2	0	0	0	0
+extended	02865	OPS 9334	P		0	present	2	0	0	0	0
+extended	02866	LES 5	P		0	present	2	0	0	0	0
+extended	02867	DODGE	P		0	present	1	0	0	0	0
+extended	02868	Transtage 14	R3		0	present	3	2	0	0	2
+extended	02949	West Ford dipoles	C  C      +	0	0	present	21	21	5	1	21
+extended	02950	West Ford dipoles	C  C      +	0	0	present	18	18	5	1	18
+extended	02969	INTELSAT II F-4	P   G  M		0	present	2	1	0	0	1
+extended	02997	West Ford dipoles	C  C      +	0	0	present	2	2	0	0	2
+extended	02998	West Ford dipoles	C  C      +	0	0	present	2	0	0	0	0
+extended	03029	ATS 3	P   G		0	present	3	3	0	0	3
+extended	03173	OV1-13	P	0	0	present	26	26	7	2	26
+extended	03174	OV1-14	P	0	0	present	11	11	2	0	11
+extended	03177	OV1-14P	C  M	0	0	present	11	11	1	0	11
+extended	03212	OV1-13P	C  M	0	0	present	18	18	5	1	18
+extended	03235	West Ford dipoles	C  C      +	0	0	present	23	23	4	1	23
+extended	03236	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03240	West Ford dipoles	C  C      +	0	0	present	2	0	0	0	0
+extended	03242	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03243	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03246	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03248	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03249	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03250	West Ford dipoles	C  C      +	0	0	present	2	0	0	0	0
+extended	03251	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03253	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03261	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03263	West Ford dipoles	C  C      +	0	0	present	2	0	0	0	0
+extended	03264	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03284	OPS 9341	P		0	present	2	0	0	0	0
+extended	03285	OPS 9342	P		0	present	2	0	0	0	0
+extended	03286	OPS 9343	P		0	present	2	0	0	0	0
+extended	03287	OPS 9344	P		0	present	2	0	0	0	0
+extended	03288	OPS 9345	P		0	present	2	0	0	0	0
+extended	03289	OPS 9346	P		0	present	2	0	0	0	0
+extended	03290	OPS 9347	P		0	present	2	0	0	0	0
+extended	03291	OPS 9348	P		0	present	2	0	0	0	0
+extended	03292	Transtage 16	R3		0	present	20	20	6	2	20
+extended	03324	West Ford dipoles	C  C      +	0	0	present	27	27	9	2	27
+extended	03329	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03334	OPS 2222	P --G---c		0	present	10	9	0	0	9
+extended	03428	OV2-5	P   G		0	present	2	0	0	0	0
+extended	03430	ERS 21	P   G		0	present	2	0	0	0	0
+extended	03431	LES 6	P   G		0	present	2	1	0	0	1
+extended	03432	Transtage 5	R3  G		0	present	2	1	0	0	1
+extended	03623	INTELSAT III F-2	P   G  G		0	present	2	0	0	0	0
+extended	03674	INTELSAT III F-3	P   G  G		0	present	4	4	1	0	4
+extended	03691	OPS 0757	P   G		0	present	3	3	0	0	3
+extended	03692	Transtage 17	R3  G		0	present	2	0	0	0	0
+extended	03756	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	03889	OPS 3148	P --G---C		0	present	2	0	0	0	0
+extended	03947	INTELSAT III F-4	P   G  G		0	present	2	0	0	0	0
+extended	03954	Vela V-A	P   D      D	0	0	present	2	0	0	0	0
+extended	03955	Vela V-B	P   D      D	0	0	present	2	0	0	0	0
+extended	04068	ATS 5	P   G		0	present	2	1	1	0	1
+extended	04069	Centaur AC-18	R2	0	0	present	5	5	2	0	5
+extended	04250	Skynet IA	P   G		0	present	2	2	0	0	2
+extended	04297	INTELSAT III F-6	P   G  G		0	present	2	0	0	0	0
+extended	04353	NATO IIA	P   G		0	present	2	1	0	0	1
+extended	04366	Vela VI-A	P   D      D	0	0	present	2	0	0	0	0
+extended	04368	Vela VI-B	P   D      D	0	0	present	2	0	0	0	0
+extended	04376	INTELSAT III F-7	P   G  M		0	present	2	0	0	0	0
+extended	04418	OPS 5346	P --G---C		0	present	1	0	0	0	0
+extended	04478	INTELSAT III F-8	P   G  F		0	present	3	2	1	0	2
+extended	04493	Skynet IB	P	0	0	present	1	0	0	0	0
+extended	04510	OPS 7329	P --G---c		0	present	2	0	0	0	0
+extended	04630	DSP F1	P		0	present	3	2	1	0	2
+extended	04632	Transtage 19	R3-----*		0	present	2	1	0	0	1
+extended	04881	INTELSAT IV F2	P   G  G		0	present	2	0	0	0	0
+extended	04902	NATO IIB	P   G		0	present	2	1	0	0	1
+extended	04924	Delta 14 Stage 3	R3	0	0	present	8	8	2	0	8
+extended	04925	Explorer XXVI dup?	Z  X	0	0	missing	0	0	0	0	0
+extended	04926	Delta 27 Stage 3	R3	0	0	present	7	7	2	0	7
+extended	04966	Kosmos-398	PP-H	0	0	present	10	10	3	0	10
+extended	05035	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	05182	West Ford dipoles	C  C      +	0	0	present	2	0	0	0	0
+extended	05204	DSP F2	P   G		0	present	1	0	0	0	0
+extended	05205	Transtage 20	R3  G   C		0	present	1	0	0	0	0
+extended	05310	DSP 3 aperture cover?	C  F		0	present	1	0	0	0	0
+extended	05587	DSCS II F-1	P   G		0	present	2	1	0	0	1
+extended	05588	DSCS II F-2	P   G		0	present	2	0	0	0	0
+extended	05589	Transtage 21	R3  G		0	present	2	1	0	0	1
+extended	05598	SSS 1	P	0	0	present	17	17	4	0	17
+extended	05709	INTELSAT IV F3	P   G  G		0	present	2	1	0	0	1
+extended	05775	INTELSAT IV F4	P   G  G		0	present	2	1	0	0	1
+extended	05851	DSP F3	P   G		0	present	1	0	0	0	0
+extended	05854	Transtage 22	R3  G		0	present	1	0	0	0	0
+extended	05919	Kosmos-482	P	0	0	present	20	20	6	1	20
+extended	05923	Blok-MVL No. 64?	R4	0	0	present	6	6	1	0	6
+extended	05953	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	05954	West Ford dipoles	C  C      +	0	0	present	18	18	4	1	18
+extended	05973	Scout S163CR Stage 4	R4	0	0	present	19	19	2	0	19
+extended	06052	INTELSAT IV F5	P   G  M		0	present	4	4	1	0	4
+extended	06073	Kosmos-482 SA	PX-S---	0	0	present	27	27	7	1	27
+extended	06278	Anik A1	P   G		0	present	2	2	0	0	2
+extended	06317	OPS 9390	P --G---c		0	present	1	0	0	0	0
+extended	06318	Agena D 2805?	R2  G   c		0	present	1	0	0	0	0
+extended	06380	OPS 6063	P --G---c		0	present	1	0	0	0	0
+extended	06437	Anik A2	P   G		0	present	3	3	0	0	3
+extended	06691	DSP F4	P   G		0	present	2	0	0	0	0
+extended	06796	INTELSAT IV F7	P   G  G		0	present	6	6	3	1	6
+extended	06973	DSCS II F-3	P   G		0	present	2	0	0	0	0
+extended	06974	DSCS II F-4	P   G		0	present	2	1	0	0	1
+extended	06976	Transtage 26	R3  G		0	present	2	2	0	0	2
+extended	07229	Kosmos-637	P   G		0	present	2	1	0	0	1
+extended	07250	Westar 1	P   G		0	present	3	3	1	0	3
+extended	07298	SMS 1	P   G		0	present	4	4	0	0	4
+extended	07318	ATS 6	P   G		0	present	5	5	1	0	5
+extended	07324	Transtage 27	R3  G		0	present	2	1	0	0	1
+extended	07325	Hawkeye 1	P	0	0	present	4	4	1	0	4
+extended	07369	NTS 1	P	0	0	present	5	5	1	0	5
+extended	07370	PTS	R2	0	0	present	16	16	7	0	16
+extended	07392	Molniya-1S	P   G		0	present	3	2	1	0	2
+extended	07466	Westar 2	P   G		0	present	6	6	1	0	6
+extended	07544	INTELSAT IV F8	P   G  M		0	present	2	1	0	0	1
+extended	07547	Skynet IIB	P   G		0	present	2	1	0	0	1
+extended	07578	Symphonie 1	P   G		0	present	2	0	0	0	0
+extended	07648	SMS 2	P   G		0	present	4	4	1	0	4
+extended	07790	Anik A3	P   G		0	present	3	3	1	1	3
+extended	07815	INTELSAT IV F1	P   G  G		0	present	4	4	1	0	4
+extended	07963	OPS 4966	P --G---C		0	present	1	0	0	0	0
+extended	07964	Agena D 2806?	R2  G   c		0	present	1	0	0	0	0
+extended	08062	COS-B	P	0	0	present	2	1	0	0	1
+extended	08064	deb Pageos	D  J	0	0	present	3	3	2	0	3
+extended	08065	deb Pageos	D  J	0	0	present	2	0	0	0	0
+extended	08074	deb Pageos	D  J	0	0	present	30	30	5	1	30
+extended	08132	Symphonie 2	P   G		0	present	3	3	0	0	3
+extended	08134	Delta 114 Stage 3	R3	0	0	present	5	5	1	1	5
+extended	08330	INTELSAT IVA F1	P   G  M		0	present	5	5	1	0	5
+extended	08357	Kosmos-775	P   G		0	present	2	2	1	0	2
+extended	08366	GOES 1	P   G		0	present	2	0	0	0	0
+extended	08476	Satcom 1	P   G  G		0	present	10	10	1	0	10
+extended	08482	DSP F5	P   G		0	present	1	0	0	0	0
+extended	08513	Raduga	P   G		0	present	1	0	0	0	0
+extended	08516	Transtage 29	R3  G		0	present	1	0	0	0	0
+extended	08517	DSP 8 Aperture Cover	C  FG		0	missing	0	0	0	0	0
+extended	08585	Hermes	P   G		0	present	2	2	0	0	2
+extended	08599	Star 24	C  M	0	0	present	2	0	0	0	0
+extended	08620	INTELSAT IVA F2	P   G  G		0	present	5	5	3	1	5
+extended	08697	Marisat 101	P   G		0	present	3	3	1	1	3
+extended	08748	SR 11A	P   G	0	0	present	2	0	0	0	0
+extended	08749	SR 11B	P   G	0	0	present	2	1	0	0	1
+extended	08751	Transtage 30	R3  G	0	0	present	3	3	1	0	3
+extended	08752	SR 11 PKM	C  M	0	0	empty	0	0	0	0	0
+extended	08753	SR 11 AKM	C  M	0	0	present	2	0	0	0	0
+extended	08774	Satcom 2	P   G  G		0	present	2	1	0	0	1
+extended	08808	NATO 3A	P   G		0	present	3	3	1	0	3
+extended	08832	P74-1 Upper Truss Assembly	C  AG		0	present	1	0	0	0	0
+extended	08838	Comstar 201	P   G		0	present	3	3	1	0	3
+extended	08882	Marisat 103	P   G		0	present	2	1	1	0	1
+extended	08916	DSP F6	P   G		0	present	1	0	0	0	0
+extended	08918	Transtage 28	R3  G		0	present	1	0	0	0	0
+extended	08919	DSP 7 Aperture Cover	C  FG		0	missing	0	0	0	0	0
+extended	09009	Palapa A1	P   G		0	present	2	0	0	0	0
+extended	09047	Comstar 202	P   G		0	present	4	4	1	0	4
+extended	09330	Delta 106 Stage 3	R3	0	0	present	5	5	1	0	5
+extended	09416	Raduga	P   G		0	present	1	1	0	0	1
+extended	09453	deb Pageos	D  J	0	0	present	1	0	0	0	0
+extended	09457	deb Pageos	D  J	0	0	present	2	2	0	0	2
+extended	09460	deb Pageos	D  J	0	0	present	2	0	0	0	0
+extended	09461	deb Pageos	D  J	0	0	present	1	0	0	0	0
+extended	09463	deb Pageos	D  J	0	0	present	1	0	0	0	0
+extended	09464	deb Pageos	D  J	0	0	present	2	1	0	0	1
+extended	09465	deb Pageos	D  J	0	0	present	2	0	0	0	0
+extended	09466	deb Pageos	D  J	0	0	present	1	0	0	0	0
+extended	09468	deb Pageos	D  J	0	0	present	19	19	6	1	19
+extended	09469	deb Pageos	D  J	0	0	present	9	8	0	0	8
+extended	09478	Marisat 102	P   G		0	present	3	2	1	0	2
+extended	09503	Ekran	P   G		0	present	2	0	0	0	0
+extended	09694	West Ford dipoles	C  C      +	0	0	present	2	0	0	0	0
+extended	09785	NATO 3B	P   G		0	present	3	3	0	0	3
+extended	09803	DSP F7	P   G		0	present	2	0	0	0	0
+extended	09852	Kiku 2	P   G		0	present	2	0	0	0	0
+extended	09855	Transtage 23	R3  G		0	present	1	0	0	0	0
+extended	09856	DSP 9 Aperture Cover	C  FG		0	present	1	0	0	0	0
+extended	09862	Palapa A2	P   G		0	present	2	0	0	0	0
+extended	09933	Delta 130 Stage 3	R3-----*	0	0	present	9	9	1	0	9
+extended	09998	SVM-5	C  M	0	0	present	1	0	0	0	0
+extended	10000	DSCS II F-7	P   G		0	present	3	3	1	0	3
+extended	10001	DSCS II F-8	P   G		0	present	2	2	0	0	2
+extended	10002	Transtage 32	R3  G		0	present	3	2	1	0	2
+extended	10016	OPS 9751	P --G---c		0	present	1	0	0	0	0
+extended	10024	INTELSAT IVA F4	P   G  G		0	present	6	6	2	1	6
+extended	10061	GOES 2	P   G		0	present	10	10	3	0	10
+extended	10143	Himawari	P   G		0	present	3	3	0	0	3
+extended	10159	Raduga	P   G		0	present	5	5	2	0	5
+extended	11567	Blok DM  No. 1L	R4  G		0	present	2	1	0	0	1
+extended	11568	Blok DM  No. 3L	R4  G		0	present	2	0	0	0	0
+extended	11569	Blok DM  No. 6L	R4  G		0	present	2	1	0	0	1
+extended	11570	Blok DM  No. 7L	R4  G		0	present	1	0	0	0	0
+extended	11676	Blok DM No. 4L	R4  G		0	present	2	0	0	0	0
+extended	11940	Transtage 24	R3  G		0	present	1	0	0	0	0
+extended	13753	P74-1 truss part	C  AG		0	present	1	0	0	0	0
+extended	15422	CANYON apogee motor?	C  MG   c		0	present	1	0	0	0	0
+extended	17872	Blok DM No. 5L	R4  G		0	present	3	2	0	0	2
+extended	18615	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	18618	deb SOZ?	D  X	0	0	present	1	0	0	0	0
+extended	18678	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	18963	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	18978	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	18979	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	18999	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19001	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19002	West Ford dipoles	C  C      +	0	0	present	10	10	5	1	10
+extended	19003	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19029	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19032	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19052	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19055	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19056	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19057	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19058	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19108	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19109	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19157	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19814	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19828	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19859	West Ford cluster	C  C      +	0	0	present	1	0	0	0	0
+extended	19860	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19880	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19891	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	19946	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	20017	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	20018	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	20022	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	20023	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	20033	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	20102	deb Transtage 8	D  P	0	0	present	1	0	0	0	0
+extended	20153	deb DASH?	D  J	0	0	present	1	0	0	0	0
+extended	20455	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	20489	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	20504	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	20799	SVM-5	C  MG		0	present	1	0	0	0	0
+extended	20835	SVM-5	C  MG		0	present	1	0	0	0	0
+extended	20836	Blok DM No. 2L	R4  G		0	present	4	4	0	0	4
+extended	20962	SVM-5	C  MG		0	present	1	0	0	0	0
+extended	21052	JPL SR-28-3	C  MG		0	present	1	0	0	0	0
+extended	21659	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	21660	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	21693	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	21748	West Ford dipoles	C  C      +	0	0	present	1	0	0	0	0
+extended	26049	deb Transtage 8	D  P	0	0	present	1	0	0	0	0
+extended	26376	Star 27 S/N 0031	C  M	0	0	present	1	0	0	0	0
+extended	26782	deb Transtage 8	D  P	0	0	present	1	0	0	0	0
+extended	27785	Agena D 2801?	R2  G		0	present	1	0	0	0	0
+extended	27786	Agena D 2802?	R2  G		0	present	1	0	0	0	0
+extended	27787	Agena D 2803?	R2  G		0	present	1	0	0	0	0
+extended	28144	Star 37C yo weight	C  Y	0	0	present	1	0	0	0	0
+extended	28145	Star 37E yo weight	C  Y	0	0	present	1	0	0	0	0
+extended	36983	deb Transtage 8	D  P	0	0	present	1	0	0	0	0
+extended	36984	deb Transtage 8	D  P	0	0	present	1	0	0	0	0
+extended	39688	CTS JBSA	C  FG		0	empty	0	0	0	0	0
+extended	39689	CTS JBSA	C  FG		0	empty	0	0	0	0	0
+extended	43000	DSP 1 Aperture Cover	C  F		0	empty	0	0	0	0	0
+extended	43288	West Ford dipoles	C  C      +	0	0	empty	0	0	0	0	0
+extended	50000	Transtage 18	R3	0	0	present	1	0	0	0	0
+extended	59985	Star 27 S/N 0016	C  MG		0	missing	0	0	0	0	0
+extended	60000	Vela spin interstage	C  A	0	0	missing	0	0	0	0	0
+extended	60001	Vela spin interstage	C  A	0	0	missing	0	0	0	0	0
+extended	60002	Vela spin interstage	C  A	0	0	missing	0	0	0	0	0
