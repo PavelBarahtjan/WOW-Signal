@@ -1,6 +1,6 @@
 # WOW! Signal
 
-I’m Pavel Barahtjan, a biochemist with an interest in physics. I used AI (GPT-6.3 Astra, Persistent mode) to try to shed some light on this cool mystery. I by no means claim to have solved it or similar. Also I dont know if the math is correct, but I hope that this can be useful for someone.
+I’m Pavel Barahtjan, a biochemist with an interest in physics. I used AI (GPT-6.3 Astra, Persistent mode for a total of 10 hours) to try to shed some light on this cool mystery. I by no means claim to have solved it or similar. Also I dont know if the math is correct, but I hope that this can be useful for someone.
 
 On 15 August 1977, the Big Ear radio telescope in Ohio recorded six strong readings in one channel. Jerry Ehman circled them on the [printout](https://ohiomemory.org/digital/collection/p267401coll32/id/12429) and wrote “Wow!” next to them.
 
