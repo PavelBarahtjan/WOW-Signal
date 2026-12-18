@@ -1,0 +1,10 @@
+# Tested with Python 3.12.2
+numpy==1.26.4
+scipy==1.13.1
+astropy==6.1.0
+astropy-iers-data==0.2024.6.3.0.31.14
+pyerfa==2.0.1.4
+PyYAML==6.0.1
+matplotlib==3.8.4
+pillow==12.0.0
+fonttools==4.51.0

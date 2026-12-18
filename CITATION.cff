@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite Pavel Barahtjan, WOW! Signal, and the repository commit. Please also cite the data providers."
+title: "WOW! Signal"
+authors:
+  - family-names: Barahtjan
+    given-names: Pavel
+repository-code: "https://github.com/PavelBarahtjan/WOW-Signal"
+url: "https://github.com/PavelBarahtjan/WOW-Signal"
+type: software
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "An analysis of the Big Ear observations of August 1977, with tests of the frequency calibration, the missing second pass and possible repeats. The code is under MIT. The original text, results and figures are under CC BY 4.0."
+keywords:
+  - "Wow! signal"
+  - "radio astronomy"
+  - "neutral hydrogen"
+  - "Big Ear"
